@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+*.lock
+package-lock.json
+yarn.lock
+
+# Secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Generated files
+dist/
+build/
+*.pptx
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
